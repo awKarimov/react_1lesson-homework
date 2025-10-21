@@ -1,0 +1,96 @@
+.container {
+  font-family: "Big Shoulders";
+  max-width: 920px;
+  height: 500px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  color: white;
+}
+
+.sedanContainer {
+  background-color: #e28625;
+}
+
+.suvContainer {
+  background-color: #006971;
+}
+
+.luxuryContainer {
+  background-color: #004140;
+}
+
+img {
+  margin-top: 48px;
+  margin-bottom: 35px;
+  margin-left: 48px;
+}
+
+p {
+  font-family: "Lexend Deca";
+  margin-left: 48px;
+  margin-right: 45px;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  margin-left: 48px;
+  font-size: 40px;
+}
+
+button {
+  margin-left: 48px;
+  margin-top: 35px;
+  padding: 12px 31px;
+}
+
+button:active {
+  background-color: inherit;
+  border: 1px solid white;
+  color: white;
+}
+
+.stButton {
+  border-radius: 25px;
+  color: #e28625;
+}
+
+.ndButton {
+  border-radius: 25px;
+  color: #006971;
+}
+
+.rdButton {
+  border-radius: 25px;
+  color: #004140;
+  margin-top: 45px;
+}
+
+@media (max-width: 730px) {
+  img {
+    margin-top: 10px;
+    margin-bottom: -25px;
+    width: 80px;
+    height: 80px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  p {
+    width: 350px;
+    font-size: 25px;
+    line-height: 28px;
+  }
+
+  button {
+    margin-bottom: 1%;
+  }
+
+  .container {
+    height: 420px;
+    grid-template-columns: 1fr;
+  }
+}
